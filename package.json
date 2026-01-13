@@ -1,0 +1,67 @@
+{
+  "name": "@orvion/n8n-nodes-orvion",
+  "version": "0.1.4",
+  "description": "n8n community node for Orvion - Create payment-protected charges and wait for payment confirmation",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "orvion",
+    "payments",
+    "x402",
+    "crypto",
+    "stablecoin",
+    "USDC"
+  ],
+  "license": "MIT",
+  "homepage": "https://orvion.sh",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "author": {
+    "name": "Orvion",
+    "email": "ekinburakozturk@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orvion/n8n-nodes-orvion.git"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc && gulp build:icons",
+    "dev": "tsc --watch",
+    "format": "prettier --write .",
+    "lint": "eslint nodes credentials --ext .ts",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/OrvionApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Orvion/Orvion.node.js",
+      "dist/nodes/OrvionTrigger/OrvionTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.50.0",
+    "gulp": "^4.0.2",
+    "n8n-workflow": "^1.20.0",
+    "prettier": "^3.1.0",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

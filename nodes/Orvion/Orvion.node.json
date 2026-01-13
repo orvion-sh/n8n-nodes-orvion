@@ -1,0 +1,28 @@
+{
+	"node": "n8n-nodes-base.orvion",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Finance & Accounting"],
+	"subcategories": {
+		"Finance & Accounting": ["Payment Processing"]
+	},
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.orvion.sh/api/authentication"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.orvion.sh/integrations/n8n"
+			}
+		]
+	},
+	"alias": ["payment", "charge", "crypto", "stablecoin", "usdc", "x402", "billing"],
+	"prompts": [
+		"Create a payment charge with Orvion",
+		"Wait for crypto payment",
+		"Charge customer in USDC",
+		"Verify payment completion"
+	]
+}
